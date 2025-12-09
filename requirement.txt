@@ -1,0 +1,7 @@
+requirement.txt
+
+streamlit
+numpy
+pandas
+scickit
+matplotlib
